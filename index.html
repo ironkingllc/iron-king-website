@@ -221,4 +221,296 @@ sections:[
 },
 {
 name:"Steel Erection",
-title:"STRUCTURAL
+title:"STRUCTURAL STEEL ERECTION",
+intro:"Experience. Precision. Safety.",
+sections:[
+["Our Erection Services",[
+"Columns and Beams",
+"Joists and Joist Girders",
+"Roof Framing Systems",
+"Steel Connections",
+"Industrial Structures",
+"Structural Modifications"
+]],
+["The Iron King Advantage",[
+"Skilled Ironworkers",
+"Safe Erection Practices",
+"Detailed Coordination",
+"Schedule Focused",
+"Quality Workmanship"
+]]
+]
+},
+{
+name:"Misc. Metals",
+title:"MISCELLANEOUS METALS",
+intro:"Custom Metal Solutions for Commercial and Industrial Projects.",
+sections:[
+["Our Metalwork",[
+"Stairs",
+"Handrails",
+"Guardrails",
+"Ladders",
+"Platforms",
+"Canopies",
+"Custom Fabrication"
+]]
+]
+},
+{
+name:"Safety",
+title:"SAFETY & QUALITY",
+intro:"A Culture of Safety. A Commitment to Quality.",
+sections:[
+["Our Safety Program",[
+"Fall Protection",
+"Rigging and Lifting Safety",
+"Aerial Lift Safety",
+"Welding Safety",
+"PPE Requirements",
+"Site-Specific Training"
+]],
+["Quality Practices",[
+"Drawing Review",
+"Field Coordination",
+"Supervisor Oversight",
+"Installation Inspections",
+"Project Documentation"
+]]
+]
+},
+{
+name:"Projects",
+title:"PROJECT PORTFOLIO",
+intro:"Building Strength Across Multiple Industries.",
+sections:[
+["Project Categories",[
+"Commercial Projects",
+"Industrial Projects",
+"Warehouses",
+"Healthcare",
+"Educational Facilities",
+"Institutional Construction"
+]],
+["Featured Projects",[
+"Project photographs and verified descriptions will be added here."
+]]
+]
+},
+{
+name:"Equipment",
+title:"EQUIPMENT & CAPABILITIES",
+intro:"Resources to Keep Your Project Moving.",
+sections:[
+["Equipment",[
+"Cranes and Lift Coordination",
+"Boom Lifts",
+"Scissor Lifts",
+"Forklifts",
+"Welding Machines",
+"Rigging Equipment"
+]],
+["Capabilities",[
+"Steel Installation",
+"Field Welding",
+"Rigging Coordination",
+"Metal Deck Installation",
+"Field Modifications"
+]]
+]
+},
+{
+name:"Industries",
+title:"INDUSTRIES SERVED",
+intro:"Steel Solutions for a Wide Range of Markets.",
+sections:[
+["Commercial",[
+"Office Buildings",
+"Retail Centers",
+"Mixed-Use Developments"
+]],
+["Industrial",[
+"Manufacturing",
+"Distribution Centers",
+"Processing Facilities"
+]],
+["Institutional",[
+"Healthcare",
+"Education",
+"Government Facilities"
+]],
+["Warehouses",[
+"Logistics",
+"Storage Facilities",
+"Distribution"
+]]
+]
+},
+{
+name:"Contact",
+title:"CONTACT IRON KING LLC",
+intro:"Let's Build Something Great Together.",
+sections:[
+["Contact Information",[
+"Phone: 305-978-5529"
+]],
+["Request a Quote",[
+"Commercial Projects",
+"Industrial Projects",
+"Structural Steel",
+"Miscellaneous Metals"
+]]
+]
+}
+];
+
+const nav=document.getElementById("navigation");
+const content=document.getElementById("content");
+
+pages.forEach((page,index)=>{
+  const button=document.createElement("button");
+  button.textContent=page.name;
+  button.type="button";
+  button.addEventListener("click",()=>showPage(index));
+  nav.appendChild(button);
+});
+
+function showPage(index){
+  const page=pages[index];
+
+  nav.querySelectorAll("button").forEach((b,i)=>{
+    b.classList.toggle("active",i===index);
+  });
+
+  content.replaceChildren();
+
+  const section=document.createElement("section");
+  section.className="page active";
+
+  const hero=document.createElement("div");
+  hero.className="hero";
+
+  const title=document.createElement("h1");
+  title.textContent=page.title;
+
+  const intro=document.createElement("p");
+  intro.textContent=page.intro;
+
+  hero.append(title,intro);
+
+  const call=document.createElement("a");
+  call.href="tel:+13059785529";
+  call.className="btn";
+  call.textContent="CALL 305-978-5529";
+  hero.appendChild(call);
+
+  section.appendChild(hero);
+
+  page.sections.forEach(([heading,items])=>{
+    const h=document.createElement("h2");
+    h.textContent=heading;
+    section.appendChild(h);
+
+    const grid=document.createElement("div");
+    grid.className="cards";
+
+    items.forEach(item=>{
+      const card=document.createElement("div");
+      card.className="card";
+
+      const h3=document.createElement("h3");
+      h3.textContent=item;
+
+      card.appendChild(h3);
+      grid.appendChild(card);
+    });
+
+    section.appendChild(grid);
+  });
+
+  if(index===9){
+    const form=document.createElement("form");
+
+    form.innerHTML=`
+      <h2>REQUEST A QUOTE</h2>
+
+      <label>Company Name
+        <input name="Company" required>
+      </label>
+
+      <label>Contact Name
+        <input name="Contact" required>
+      </label>
+
+      <label>Email
+        <input type="email" name="Email" required>
+      </label>
+
+      <label>Phone
+        <input type="tel" name="Phone" required>
+      </label>
+
+      <label>Project Location
+        <input name="Location">
+      </label>
+
+      <label>Project Type
+        <select name="Project Type">
+          <option>Structural Steel</option>
+          <option>Miscellaneous Metals</option>
+          <option>Welding</option>
+          <option>Other</option>
+        </select>
+      </label>
+
+      <label>Project Description
+        <textarea name="Description" rows="5" required></textarea>
+      </label>
+
+      <button class="btn" type="submit">
+        PREPARE QUOTE EMAIL
+      </button>
+
+      <p>This preview opens your email app.
+      Attach plans manually.</p>
+    `;
+
+    form.addEventListener("submit",e=>{
+      e.preventDefault();
+
+      if(!form.reportValidity())return;
+
+      const data=new FormData(form);
+
+      const body=Array.from(data.entries())
+        .map(([key,value])=>key+": "+value)
+        .join("\n");
+
+      window.location.href=
+        "mailto:?subject="+
+        encodeURIComponent("Iron King LLC Quote Request")+
+        "&body="+encodeURIComponent(body);
+    });
+
+    section.appendChild(form);
+  }
+
+  const quote=document.createElement("button");
+  quote.type="button";
+  quote.className="btn";
+  quote.textContent="REQUEST A QUOTE";
+
+  quote.addEventListener("click",()=>showPage(9));
+
+  section.appendChild(quote);
+  content.appendChild(section);
+
+  window.scrollTo(0,0);
+}
+
+showPage(0);
+</script>
+
+</body>
+</html>
+
