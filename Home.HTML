@@ -1,0 +1,1103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>IRON KING LLC | Structural Steel Construction</title>
+
+<meta name="description"
+content="IRON KING LLC provides structural steel erection, miscellaneous metals, welding and construction services. We speak Spanish too.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+/* ==============================
+   IRON KING LLC BRAND COLORS
+============================== */
+
+:root {
+    --black: #0A0A0A;
+    --gold: #D4AF37;
+    --darkgold: #B58B2A;
+    --steel: #292929;
+    --gray: #BDBDBD;
+    --white: #FFFFFF;
+}
+
+/* GENERAL */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--black);
+    color: var(--white);
+    font-family: 'Montserrat', sans-serif;
+    line-height: 1.6;
+}
+
+img {
+    max-width: 100%;
+}
+
+.container {
+    width: 92%;
+    max-width: 1250px;
+    margin: auto;
+}
+
+h1, h2, h3 {
+    font-family: 'Oswald', sans-serif;
+    text-transform: uppercase;
+    line-height: 1.15;
+}
+
+h2 {
+    font-size: clamp(30px, 4vw, 48px);
+    margin-bottom: 25px;
+}
+
+p {
+    margin-bottom: 15px;
+}
+
+/* SPANISH ANNOUNCEMENT */
+
+.spanish-banner {
+    background: var(--gold);
+    color: #111;
+    text-align: center;
+    padding: 10px;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+/* HEADER */
+
+header {
+    background: #050505;
+    border-bottom: 2px solid var(--gold);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.header-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    min-height: 105px;
+}
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    text-decoration: none;
+    color: white;
+}
+
+.logo-area img {
+    width: 100px;
+    height: 95px;
+    object-fit: contain;
+}
+
+.logo-text {
+    font-family: 'Oswald', sans-serif;
+    font-size: 25px;
+    color: var(--gold);
+    font-weight: 700;
+}
+
+.logo-text small {
+    display: block;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 10px;
+    color: white;
+    letter-spacing: 1px;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 17px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 600;
+    transition: color .2s;
+}
+
+nav a:hover,
+nav a.active {
+    color: var(--gold);
+}
+
+.menu-toggle {
+    display: none;
+    background: var(--gold);
+    color: black;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 15px;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 690px;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(0,0,0,.91),
+            rgba(0,0,0,.55),
+            rgba(0,0,0,.25)
+        ),
+        url("hero-steel.jpg") center/cover;
+
+    display: flex;
+    align-items: center;
+    border-bottom: 4px solid var(--gold);
+}
+
+.hero-content {
+    max-width: 800px;
+    padding: 80px 0;
+}
+
+.hero-label {
+    color: var(--gold);
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: clamp(45px, 7vw, 88px);
+    color: var(--gold);
+    margin-bottom: 25px;
+}
+
+.hero-slogan {
+    font-size: clamp(18px, 2.5vw, 28px);
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+
+.hero-description {
+    font-size: 16px;
+    max-width: 650px;
+    color: #EEEEEE;
+}
+
+.buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 35px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 15px 27px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 700;
+    text-align: center;
+    transition: .2s;
+}
+
+.btn-gold {
+    background: var(--gold);
+    color: #111;
+    border: 2px solid var(--gold);
+}
+
+.btn-gold:hover {
+    background: #F1C95D;
+}
+
+.btn-outline {
+    background: rgba(0,0,0,.5);
+    color: white;
+    border: 2px solid var(--gold);
+}
+
+.btn-outline:hover {
+    background: var(--gold);
+    color: black;
+}
+
+/* SECTION GENERAL */
+
+.section {
+    padding: 95px 0;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-heading span {
+    color: var(--gold);
+    font-weight: 700;
+    letter-spacing: 2px;
+    font-size: 12px;
+}
+
+.section-heading h2 {
+    margin-top: 12px;
+}
+
+.gold-line {
+    width: 85px;
+    height: 4px;
+    background: var(--gold);
+    margin: 20px auto;
+}
+
+/* COMPANY INTRODUCTION */
+
+.about-section {
+    background: #111111;
+}
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 55px;
+    align-items: center;
+}
+
+.about-image {
+    width: 100%;
+    min-height: 360px;
+    background:
+        linear-gradient(
+            rgba(0,0,0,.15),
+            rgba(0,0,0,.15)
+        ),
+        url("about-steel.jpg") center/cover;
+
+    border: 2px solid var(--darkgold);
+    border-radius: 8px;
+}
+
+.about-content h2 {
+    color: var(--gold);
+}
+
+.about-content p {
+    color: #DDDDDD;
+    font-size: 15px;
+}
+
+/* SERVICES */
+
+.services-section {
+    background: #0A0A0A;
+}
+
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.service-card {
+    background: #191919;
+    border: 1px solid #454545;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: .3s;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--gold);
+}
+
+.service-image {
+    height: 190px;
+    background-size: cover;
+    background-position: center;
+    background-color: #303030;
+}
+
+.service-info {
+    padding: 25px;
+}
+
+.service-info h3 {
+    color: var(--gold);
+    font-size: 23px;
+    margin-bottom: 12px;
+}
+
+.service-info p {
+    font-size: 13px;
+    color: #DDDDDD;
+}
+
+/* WHY CHOOSE US */
+
+.why-section {
+    background: #141414;
+}
+
+.why-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.why-card {
+    text-align: center;
+    background: #202020;
+    padding: 35px 20px;
+    border: 1px solid #665125;
+    border-radius: 8px;
+}
+
+.why-icon {
+    font-size: 35px;
+    color: var(--gold);
+    margin-bottom: 15px;
+}
+
+.why-card h3 {
+    font-size: 21px;
+    color: var(--gold);
+    margin-bottom: 10px;
+}
+
+.why-card p {
+    font-size: 13px;
+    color: #DDD;
+}
+
+/* PROJECTS */
+
+.projects-section {
+    background: #0A0A0A;
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.project-card {
+    background: #1B1B1B;
+    border: 1px solid #665125;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.project-image {
+    height: 250px;
+    background-size: cover;
+    background-position: center;
+    background-color: #333;
+}
+
+.project-info {
+    padding: 25px;
+}
+
+.project-info h3 {
+    color: var(--gold);
+    margin-bottom: 10px;
+}
+
+.project-info p {
+    font-size: 13px;
+}
+
+/* SAFETY */
+
+.safety-section {
+    background:
+        linear-gradient(
+            rgba(0,0,0,.9),
+            rgba(0,0,0,.9)
+        ),
+        url("safety.jpg") center/cover;
+
+    text-align: center;
+}
+
+.safety-section h2 {
+    color: var(--gold);
+}
+
+.safety-section p {
+    max-width: 800px;
+    margin: 20px auto;
+}
+
+/* CALL TO ACTION */
+
+.cta-section {
+    background: linear-gradient(135deg,#171717,#080808);
+    padding: 100px 20px;
+    text-align: center;
+    border-top: 3px solid var(--gold);
+    border-bottom: 3px solid var(--gold);
+}
+
+.cta-section h2 {
+    color: var(--gold);
+    font-size: clamp(35px,5vw,60px);
+}
+
+.cta-section p {
+    max-width: 700px;
+    margin: 20px auto;
+}
+
+/* FOOTER */
+
+footer {
+    background: #050505;
+    padding: 65px 20px 30px;
+    text-align: center;
+}
+
+.footer-logo {
+    width: 160px;
+    margin-bottom: 20px;
+}
+
+footer h3 {
+    color: var(--gold);
+    font-size: 27px;
+}
+
+footer p {
+    font-size: 13px;
+}
+
+.footer-phone {
+    color: var(--gold);
+    text-decoration: none;
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.footer-bottom {
+    border-top: 1px solid #444;
+    margin-top: 40px;
+    padding-top: 20px;
+    font-size: 12px;
+    color: #AAA;
+}
+
+/* MOBILE CALL BUTTON */
+
+.floating-call {
+    position: fixed;
+    bottom: 18px;
+    right: 18px;
+    z-index: 999;
+    background: var(--gold);
+    color: black;
+    padding: 13px 22px;
+    border-radius: 35px;
+    text-decoration: none;
+    font-weight: 700;
+    box-shadow: 0 4px 20px rgba(0,0,0,.5);
+}
+
+/* TABLET */
+
+@media(max-width:1050px) {
+
+    .menu-toggle {
+        display: block;
+    }
+
+    nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: #080808;
+        padding: 25px;
+        flex-direction: column;
+        border-bottom: 2px solid var(--gold);
+    }
+
+    nav.open {
+        display: flex;
+    }
+
+    nav a {
+        padding: 10px;
+        font-size: 15px;
+    }
+
+    .service-grid,
+    .projects-grid {
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .why-grid {
+        grid-template-columns: repeat(2,1fr);
+    }
+}
+
+/* MOBILE */
+
+@media(max-width:650px) {
+
+    .header-inner {
+        min-height: 85px;
+    }
+
+    .logo-area img {
+        width: 75px;
+        height: 75px;
+    }
+
+    .logo-text {
+        font-size: 20px;
+    }
+
+    .hero {
+        min-height: 600px;
+    }
+
+    .hero-content {
+        padding: 65px 0;
+    }
+
+    .about-grid,
+    .service-grid,
+    .projects-grid,
+    .why-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section {
+        padding: 65px 0;
+    }
+
+    .buttons {
+        flex-direction: column;
+    }
+
+    .btn {
+        width: 100%;
+    }
+
+    .floating-call {
+        padding: 12px 17px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- SPANISH ANNOUNCEMENT -->
+
+<div class="spanish-banner">
+    WE SPEAK SPANISH TOO • SE HABLA ESPAÑOL
+</div>
+
+<!-- HEADER -->
+
+<header>
+<div class="container header-inner">
+
+<a href="home.html" class="logo-area">
+
+<img
+src="file_00000000231482129d94e2a651699239.webp"
+alt="IRON KING LLC Official Logo">
+
+<div class="logo-text">
+IRON KING LLC
+<small>BUILD STRONG, STANDING LONG.</small>
+</div>
+
+</a>
+
+<button
+class="menu-toggle"
+type="button"
+id="menuToggle"
+aria-label="Open navigation"
+aria-expanded="false"
+aria-controls="mainNav">
+☰
+</button>
+
+<nav id="mainNav">
+<a href="home.html" class="active">HOME</a>
+<a href="index.html">CURRENT SITE</a>
+<a href="#about">ABOUT</a>
+<a href="#services">SERVICES</a>
+<a href="#projects">PROJECTS</a>
+<a href="#safety">SAFETY</a>
+<a href="#contact">CONTACT</a>
+</nav>
+
+</div>
+</header>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<div class="container">
+
+<div class="hero-content">
+
+<p class="hero-label">
+STRUCTURAL STEEL CONTRACTOR
+</p>
+
+<h1>
+BUILD STRONG,<br>
+STANDING LONG.
+</h1>
+
+<p class="hero-slogan">
+Pride in Every Erection.
+</p>
+
+<p class="hero-description">
+Professional structural steel erection,
+miscellaneous metals, welding,
+fabrication support and construction
+services for commercial and industrial projects.
+</p>
+
+<div class="buttons">
+
+<a href="#contact" class="btn btn-gold">
+REQUEST A QUOTE →
+</a>
+
+<a href="tel:+13059785529" class="btn btn-outline">
+CALL 305-978-5529
+</a>
+
+</div>
+
+</div>
+</div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section class="section about-section" id="about">
+
+<div class="container about-grid">
+
+<div class="about-image"
+role="img"
+aria-label="Structural steel construction photograph">
+</div>
+
+<div class="about-content">
+
+<p class="hero-label">WHO WE ARE</p>
+
+<h2>
+THE STRENGTH BEHIND EVERY STRUCTURE
+</h2>
+
+<p>
+IRON KING LLC provides structural steel
+and miscellaneous metals solutions for
+commercial, industrial and institutional
+construction projects.
+</p>
+
+<p>
+Our approach emphasizes safety,
+quality workmanship, project coordination
+and reliable communication.
+</p>
+
+<a href="index.html" class="btn btn-gold">
+LEARN MORE →
+</a>
+
+</div>
+
+</div>
+</section>
+
+<!-- SERVICES -->
+
+<section class="section services-section" id="services">
+
+<div class="container">
+
+<div class="section-heading">
+
+<span>WHAT WE DO</span>
+
+<h2>OUR SERVICES</h2>
+
+<div class="gold-line"></div>
+
+<p>
+Professional steel construction solutions.
+</p>
+
+</div>
+
+<div class="service-grid">
+
+<div class="service-card">
+<div class="service-image"
+style="background-image:url('steel-erection.jpg')"></div>
+<div class="service-info">
+<h3>Structural Steel Erection</h3>
+<p>Columns, beams, joists, girders and roof framing.</p>
+</div>
+</div>
+
+<div class="service-card">
+<div class="service-image"
+style="background-image:url('misc-metals.jpg')"></div>
+<div class="service-info">
+<h3>Miscellaneous Metals</h3>
+<p>Stairs, handrails, guardrails, ladders and platforms.</p>
+</div>
+</div>
+
+<div class="service-card">
+<div class="service-image"
+style="background-image:url('metal-deck.jpg')"></div>
+<div class="service-info">
+<h3>Metal Deck Installation</h3>
+<p>Roof decking and composite floor deck systems.</p>
+</div>
+</div>
+
+<div class="service-card">
+<div class="service-image"
+style="background-image:url('welding.jpg')"></div>
+<div class="service-info">
+<h3>Welding & Modifications</h3>
+<p>Field welding and structural modifications.</p>
+</div>
+</div>
+
+<div class="service-card">
+<div class="service-image"
+style="background-image:url('rigging.jpg')"></div>
+<div class="service-info">
+<h3>Rigging Coordination</h3>
+<p>Steel lifting, placement and equipment coordination.</p>
+</div>
+</div>
+
+<div class="service-card">
+<div class="service-image"
+style="background-image:url('fabrication.jpg')"></div>
+<div class="service-info">
+<h3>Fabrication Support</h3>
+<p>Shop and field coordination for steel components.</p>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- WHY IRON KING -->
+
+<section class="section why-section">
+
+<div class="container">
+
+<div class="section-heading">
+<span>OUR COMMITMENT</span>
+<h2>WHY CHOOSE IRON KING?</h2>
+<div class="gold-line"></div>
+</div>
+
+<div class="why-grid">
+
+<div class="why-card">
+<div class="why-icon">◆</div>
+<h3>Safety</h3>
+<p>Commitment to jobsite safety and hazard awareness.</p>
+</div>
+
+<div class="why-card">
+<div class="why-icon">◆</div>
+<h3>Quality</h3>
+<p>Professional steel construction workmanship.</p>
+</div>
+
+<div class="why-card">
+<div class="why-icon">◆</div>
+<h3>Reliability</h3>
+<p>Project coordination and schedule awareness.</p>
+</div>
+
+<div class="why-card">
+<div class="why-icon">◆</div>
+<h3>Communication</h3>
+<p>Responsive coordination with project teams.</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- PROJECTS -->
+
+<section class="section projects-section" id="projects">
+
+<div class="container">
+
+<div class="section-heading">
+
+<span>OUR WORK</span>
+
+<h2>FEATURED PROJECTS</h2>
+
+<div class="gold-line"></div>
+
+<p>
+Explore the types of construction projects we support.
+</p>
+
+</div>
+
+<div class="projects-grid">
+
+<div class="project-card">
+
+<div class="project-image"
+style="background-image:url('project-commercial.jpg')"></div>
+
+<div class="project-info">
+<h3>Commercial Construction</h3>
+<p>Structural steel framing and installation.</p>
+</div>
+
+</div>
+
+<div class="project-card">
+
+<div class="project-image"
+style="background-image:url('project-industrial.jpg')"></div>
+
+<div class="project-info">
+<h3>Industrial Facilities</h3>
+<p>Industrial steel structures and project coordination.</p>
+</div>
+
+</div>
+
+<div class="project-card">
+
+<div class="project-image"
+style="background-image:url('project-warehouse.jpg')"></div>
+
+<div class="project-info">
+<h3>Warehouse Construction</h3>
+<p>Steel framing and roof structure installation.</p>
+</div>
+
+</div>
+
+</div>
+
+<p style="text-align:center;margin-top:30px;color:#bbb;">
+Project photographs and completed project details
+will be added after verification.
+</p>
+
+</div>
+</section>
+
+<!-- SAFETY -->
+
+<section class="section safety-section" id="safety">
+
+<div class="container">
+
+<p class="hero-label">
+SAFETY & QUALITY
+</p>
+
+<h2>
+SAFETY IS OUR FOUNDATION
+</h2>
+
+<p>
+At IRON KING LLC, we recognize that safe planning,
+proper training, personal protective equipment
+and hazard awareness are essential to
+successful steel construction operations.
+</p>
+
+<a href="#contact" class="btn btn-gold">
+CONTACT OUR TEAM →
+</a>
+
+</div>
+</section>
+
+<!-- CTA -->
+
+<section class="cta-section" id="contact">
+
+<div class="container">
+
+<h2>
+READY TO BUILD WITH THE BEST?
+</h2>
+
+<p>
+Whether your project involves structural steel,
+miscellaneous metals or field modifications,
+contact IRON KING LLC to discuss your requirements.
+</p>
+
+<p>
+<strong>
+BUILD STRONG, STANDING LONG.
+</strong>
+</p>
+
+<p>
+WE SPEAK SPANISH TOO • SE HABLA ESPAÑOL
+</p>
+
+<div class="buttons"
+style="justify-content:center;">
+
+<a href="index.html" class="btn btn-gold">
+REQUEST A QUOTE →
+</a>
+
+<a href="tel:+13059785529" class="btn btn-outline">
+CALL 305-978-5529
+</a>
+
+</div>
+
+</div>
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+<img
+class="footer-logo"
+src="file_00000000231482129d94e2a651699239.webp"
+alt="IRON KING LLC Logo">
+
+<h3>IRON KING LLC</h3>
+
+<p>
+<strong>BUILD STRONG, STANDING LONG.</strong>
+</p>
+
+<p>Pride in Every Erection.</p>
+
+<p>
+Structural Steel • Miscellaneous Metals •
+Welding • Steel Erection
+</p>
+
+<p>
+WE SPEAK SPANISH TOO • SE HABLA ESPAÑOL
+</p>
+
+<a href="tel:+13059785529" class="footer-phone">
+305-978-5529
+</a>
+
+<div class="footer-bottom">
+© IRON KING LLC. All Rights Reserved.
+</div>
+
+</footer>
+
+<!-- FLOATING CALL BUTTON -->
+
+<a href="tel:+13059785529" class="floating-call">
+☎ CALL NOW
+</a>
+
+<script>
+
+const menuToggle =
+document.getElementById("menuToggle");
+
+const mainNav =
+document.getElementById("mainNav");
+
+menuToggle.addEventListener("click", function() {
+
+    const isOpen =
+    mainNav.classList.toggle("open");
+
+    menuToggle.setAttribute(
+        "aria-expanded",
+        String(isOpen)
+    );
+
+});
+
+mainNav.querySelectorAll("a").forEach(function(link) {
+
+    link.addEventListener("click", function() {
+
+        mainNav.classList.remove("open");
+
+        menuToggle.setAttribute(
+            "aria-expanded",
+            "false"
+        );
+
+    });
+
+});
+
+</script>
+
+</body>
+</html>
