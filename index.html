@@ -581,7 +581,42 @@ footer strong {
         height: 100px;
     }
 }
-#ironKingQuoteForm button {
+/* IRON KING LLC - QUOTE FORM LAYOUT */
+
+#ironKingQuoteForm {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+  width: 100%;
+}
+
+#ironKingQuoteForm label {
+  display: block;
+  color: #d4af37;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+#ironKingQuoteForm input,
+#ironKingQuoteForm select,
+#ironKingQuoteForm textarea {
+  display: block;
+  width: 100%;
+  padding: 14px;
+  background: #1c1c1c;
+  color: #ffffff;
+  border: 1px solid #d4af37;
+  border-radius: 6px;
+  font-size: 16px;
+  box-sizing: border-box;
+}
+
+#ironKingQuoteForm textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+   
+   #ironKingQuoteForm button {
   width: 100%;
   margin-top: 15px;
 }
