@@ -933,6 +933,64 @@ Online quote submissions will be enabled
 after the contact form is configured.
 </p>
 
+<!-- REQUEST A QUOTE FORM -->
+<div id="quote-form" style="max-width:720px;margin:40px auto;padding:30px;background:#111;border:1px solid #d4af37;border-radius:12px;text-align:left;">
+
+  <h2 style="color:#d4af37;text-align:center;">
+    REQUEST A QUOTE
+  </h2>
+
+  <p style="text-align:center;">
+    Tell us about your upcoming steel construction project.
+  </p>
+
+  <form id="ironKingQuoteForm">
+
+    <label for="company">Company Name *</label>
+    <input id="company" name="company" type="text" required>
+
+    <label for="contactName">Contact Name *</label>
+    <input id="contactName" name="contactName" type="text" required>
+
+    <label for="email">Email Address *</label>
+    <input id="email" name="email" type="email" required>
+
+    <label for="phone">Phone Number *</label>
+    <input id="phone" name="phone" type="tel" required>
+
+    <label for="projectName">Project Name *</label>
+    <input id="projectName" name="projectName" type="text" required>
+
+    <label for="location">Project Location *</label>
+    <input id="location" name="location" type="text" required>
+
+    <label for="service">Services Required *</label>
+    <select id="service" name="service" required>
+      <option value="">Select a Service</option>
+      <option>Structural Steel Erection</option>
+      <option>Miscellaneous Metals</option>
+      <option>Welding</option>
+      <option>Fabrication Support</option>
+    </select>
+
+    <label for="description">Project Description</label>
+    <textarea id="description" name="description" rows="5"></textarea>
+
+    <label for="drawings">Upload Drawings (PDF)</label>
+    <input id="drawings" name="drawings" type="file" accept=".pdf,application/pdf">
+
+    <p style="font-size:13px;color:#ccc;">
+      Online submissions are not yet enabled.
+      Please call 305-978-5529 for assistance.
+    </p>
+
+    <button type="button" disabled
+      style="background:#d4af37;color:#000;padding:15px 25px;border:0;border-radius:6px;font-weight:bold;opacity:.6;cursor:not-allowed;">
+      SUBMIT REQUEST (COMING SOON)
+    </button>
+
+  </form>
+</div>
 </div>
 
 </section>
