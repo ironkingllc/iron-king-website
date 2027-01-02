@@ -391,25 +391,15 @@ nav a.active {
    FOOTER
 =================================== */
 
-footer {
-    background: #050608;
-    padding: 45px 20px;
-    text-align: center;
-}
+/* IRON KING LLC - FOOTER LOGO DESKTOP */
 
-.footer-logo {
-    width: 100px;
-    background: white;
-    border-radius: 5px;
-}
-
-footer p {
-    font-size: 13px;
-    color: #DDDDDD;
-}
-
-footer strong {
-    color: var(--brightgold);
+@media (min-width: 601px) {
+    footer img {
+        width: 160px !important;
+        max-width: 100%;
+        height: auto !important;
+        object-fit: contain;
+    }
 }
 
 /* ===================================
@@ -759,6 +749,36 @@ footer strong {
         height: auto !important;
         object-fit: contain;
     }
+}
+/* IRON KING LLC - FOOTER LAYOUT */
+
+footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: auto !important;
+    max-height: none !important;
+    overflow: visible !important;
+    padding: 35px 20px 45px;
+    text-align: center;
+}
+
+footer img {
+    display: block;
+    width: 160px;
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+    margin: 0 auto 20px;
+}
+
+footer p {
+    display: block;
+    color: #ffffff;
+    font-size: 16px;
+    line-height: 1.5;
+    margin: 6px 0;
 }
 </style>
 </head>
