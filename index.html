@@ -708,6 +708,38 @@ footer strong {
     line-height: 1.5;
     margin: 8px 0;
 }
+/* IRON KING LLC - MOBILE FEATURE LAYOUT */
+
+@media (max-width: 600px) {
+    .features .feature-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .features .feature {
+        min-width: 0;
+        padding: 18px 10px;
+        text-align: center;
+    }
+
+    .features .feature-icon {
+        font-size: 28px;
+        margin-bottom: 8px;
+    }
+
+    .features .feature h3 {
+        font-size: clamp(20px, 5vw, 26px);
+        line-height: 1.2;
+        overflow-wrap: break-word;
+    }
+
+    .features .feature p {
+        font-size: 14px;
+        line-height: 1.5;
+        overflow-wrap: break-word;
+    }
+}
 </style>
 </head>
 
